@@ -24,10 +24,10 @@ A real-time face recognition attendance system built using Python, OpenCV, and t
 ---
 
 ## Project Structure
-main.py
-images/
-attendance.csv
-sound.wav
+- main.py
+- images/
+- attendance.csv
+- sound.wav
 
 ---
 
